@@ -31,7 +31,7 @@ spring:
       password: ${redis_password}
       timeout: 3000ms
       ssl:
-        enabled: true
+        enabled: false
   cache:
     type: redis
 
